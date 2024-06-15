@@ -1,7 +1,5 @@
 Over time, some packs change the way they work completely between versions. You can find information about them here:
 
-***
-
 ## Gravestones
 v 4.0
 * Rather than collecting items in a pile, the players inventory is now collected into a single-use Bundle that you receive when crouch over the grave to remove it.
