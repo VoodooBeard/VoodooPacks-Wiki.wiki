@@ -11,4 +11,4 @@ v 2.0
 
 ## Dimensional Quarry
 
-* _LOTS_ of stuff happening with this one. Coming soon.
+* _LOTS_ of stuff happening with this one. Coming soon, I promise.
