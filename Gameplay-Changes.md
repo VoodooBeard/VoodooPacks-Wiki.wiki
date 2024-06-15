@@ -8,3 +8,7 @@ v 4.0
 v 2.0
 * Death book now correctly renders death coordinates when a player is non-OP (on a server) or in a single-player world without cheats.
 * Removed the option to show coordinates in the chat, as the book now works as originally intended.
+
+## Dimensional Quarry
+
+* _LOTS_ of stuff happening with this one. Coming soon.
